@@ -1,4 +1,4 @@
-# Noticias_Vd.Rs.Semanal_Revista
+# NavNewITE2026
 
 ![Android](https://img.shields.io/badge/Plataforma-Android-3DDC84?logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/Lenguaje-Kotlin-7F52FF?logo=kotlin&logoColor=white) ![XML](https://img.shields.io/badge/Interfaces-XML-orange) ![Gradle](https://img.shields.io/badge/Build-Gradle-02303A?logo=gradle)
 
